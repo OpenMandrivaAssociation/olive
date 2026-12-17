@@ -19,7 +19,6 @@ Patch2:		olive-ffmpeg9.patch
 Patch3:		olive-oiio3.patch
 Patch4:		olive-ocio-gettexture.patch
 
-BuildRequires:  qt5-devel
 BuildRequires:  qt5-qtbase-devel
 BuildRequires:  pkgconfig(Qt5Svg)
 BuildRequires:  desktop-file-utils
